@@ -1,0 +1,33 @@
+
+# OpenAI and environment configuration
+openai
+python-dotenv
+
+# Document processing
+pypdf
+
+# RAG and vector database
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+chromadb
+
+# API development
+fastapi
+uvicorn[standard]
+pydantic
+
+# AI agents
+langgraph
+
+# Evaluation
+ragas
+pandas
+
+# Frontend
+streamlit
+
+# Testing
+pytest
+httpx
